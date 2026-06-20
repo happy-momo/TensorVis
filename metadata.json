@@ -1,0 +1,6 @@
+{
+  "name": "Neural Vision 3D",
+  "description": "3D visualization tool for Transformer, CNN, and RNN model architectures, training processes, and GPU execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
